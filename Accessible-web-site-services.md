@@ -1,6 +1,6 @@
 Hi I know that you've advanced quite a bit on this but here's a pallet suggestion to improve the website's accesability: 
 
-![QGIS FROG](https://codepen.io/lindangulopez/pen/yLXeZrE)
+[QGIS FROG](https://codepen.io/lindangulopez/pen/yLXeZrE)
 
 ##### Play with these all you want. 
 
