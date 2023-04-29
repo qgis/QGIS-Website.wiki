@@ -2,7 +2,7 @@ Hi I know that you've advanced quite a bit on this but here's a colour pallet su
 
 [QGIS FROG](https://codepen.io/lindangulopez/pen/yLXeZrE)
 
-##### Play with these all you want. 
+##### Play with these [colours](https://github.com/qgis/QGIS-Hugo/blob/main/img/colorbrewer.pdf) all you want. 
 
   --color-bg: #ffffbf;
   --color-skin-light: #d9ef8b;
