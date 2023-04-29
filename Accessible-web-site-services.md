@@ -15,6 +15,6 @@ Hi I know that you've advanced quite a bit on this but here's a pallet suggestio
   --color-eyeball: #d73027;
   --color-shadow: #fee08b;  
 
-The idea is to use tints because QGIS tints are not easy to make accessable.
+The idea is to use tints and shades because QGIS hues are not easy to make accessable.
 
 Learn more about [ColorBrewer](https://accessiblewebsiteservices.com/accessible-maps-color-advice-for-cartography/)
